@@ -25,6 +25,7 @@ mysql -u root -p --force < db/04_testes_integridade.sql   # todos os comandos de
 # edite a senha em db/05_usuario_aplicacao.sql e rode:
 mysql -u root -p < db/05_usuario_aplicacao.sql
 mysql -u root -p < db/06_indicadores_mensais.sql      # view dos indicadores por mês
+mysql -u root -p < db/07_renovar_demo.sql           # renova os lotes de demonstração (validade vence com o tempo)
 ```
 
 São 9 tabelas, 7 views, 2 procedures e 1 evento diário. A análise preditiva usa média móvel ponderada (4 semanas, pesos 4-3-2-1) calculada com funções de janela. A acurácia do método é medida no histórico (`vw_acuracia_previsao`).
