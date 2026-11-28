@@ -10,7 +10,20 @@ function desenharMenu() {
     ? `<div class="quem">${esc(sessao.nome)}<small>${PERFIL[sessao.perfil] || ""}</small></div><button onclick="sair()">Sair</button>`
     : `<button onclick="ir('login')">Entrar</button>`;
 }
-function ir(tela) { telaAtual = tela; desenharMenu(); window.scrollTo(0, 0); TELAS[tela](); }
+async function ir(tela) {
+  telaAtual = tela; desenharMenu(); window.scrollTo(0, 0);
+  try { await TELAS[tela](); }
+  catch (e) {
+    if (e.status === 401 && sessao) {
+      // o token vale 8 horas: depois disso é preciso entrar de novo
+      sessao = null; sessionStorage.removeItem("fc_sessao");
+      telaAtual = "login"; desenharMenu(); TELAS.login();
+      aviso("Sua sessão expirou. Entre de novo.", false);
+    } else {
+      aviso(e.message || "Não foi possível abrir esta tela.", false);
+    }
+  }
+}
 function sair() { sessao = null; sessionStorage.removeItem("fc_sessao"); ir("login"); }
 document.querySelectorAll("#menu a").forEach(a => a.onclick = () => ir(a.dataset.tela));
 

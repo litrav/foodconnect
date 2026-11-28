@@ -13,7 +13,7 @@ async function api(url, opts = {}) {
   if (sessao) headers.Authorization = "Bearer " + sessao.token;
   const r = await fetch(url, { ...opts, headers });
   const j = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(j.erro || "Erro " + r.status);
+  if (!r.ok) { const e = new Error(j.erro || "Erro " + r.status); e.status = r.status; throw e; }
   return j;
 }
 function aviso(texto, ok = true) {
