@@ -6,7 +6,7 @@ Declaramos isso por transparência. O Manifesto Ânima para o Uso da IA pede tra
 
 ## Por que há commits assinados por "Claude"
 
-Quatro dos cinco commits deste repositório têm "Claude" como autor, porque foram criados pelo assistente a partir da conta e do ambiente dos alunos, a pedido deles. Cada um traz a linha `Co-Authored-By: Claude`. O restante do histórico é dos alunos.
+Quatro dos cinco commits deste repositório têm "Claude" como autor, porque foram criados pelo assistente a partir da conta e do ambiente dos alunos, a pedido deles. Cada um traz a linha `Co-Authored-By: Claude`. O histórico foi mantido como está, sem reescrita. O restante do histórico é dos alunos.
 
 | Commit | Data | O que o Claude fez |
 |---|---|---|
@@ -18,7 +18,7 @@ Quatro dos cinco commits deste repositório têm "Claude" como autor, porque for
 ## Onde o Claude ajudou
 
 - Modelagem e SQL: sugestões de modelo, escrita dos scripts (tabelas, views, procedures, previsão por média móvel ponderada, triggers, perfis, índices, backup).
-- Código: API em Node.js e telas do site.
+- Código: o site e as telas foram desenvolvidos pelos alunos. O Claude fez alterações pontuais, que aparecem nos commits acima: login e indicadores mensais (907cd14, inclui arquivos do `frontend/`) e o aviso de sessão expirada (d2b74b9, `frontend/js/app.js` e `util.js`).
 - Publicação: roteiro de implantação na Oracle Cloud.
 - Documentos: rascunho dos checkpoints e do relatório final, do banner, do roteiro e das falas do vídeo e do vídeo visual.
 
