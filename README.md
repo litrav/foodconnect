@@ -4,6 +4,10 @@ Sistema que conecta **excedentes de alimentos** de restaurantes, padarias e merc
 
 Projeto da A3 de Banco de Dados (Universidade Anhembi Morumbi), feito por Pedro Henrique Trofino Queiroz e João Vitor Dias Freire.
 
+## Uso de IA
+
+O projeto teve apoio do assistente de IA Claude, e alguns commits são assinados por ele. Veja [AI_USE.md](AI_USE.md).
+
 ## Estrutura
 
 | Pasta | Conteúdo |
