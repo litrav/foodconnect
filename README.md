@@ -26,6 +26,10 @@ mysql -u root -p --force < db/04_testes_integridade.sql   # todos os comandos de
 mysql -u root -p < db/05_usuario_aplicacao.sql
 mysql -u root -p < db/06_indicadores_mensais.sql      # view dos indicadores por mês
 mysql -u root -p < db/07_renovar_demo.sql           # renova os lotes de demonstração (validade vence com o tempo)
+mysql -u root -p < db/08_triggers.sql              # tabela de auditoria e 6 triggers
+mysql -u root -p < db/09_perfis_dcl.sql            # perfis, usuários nominais, GRANT e REVOKE (troque as senhas)
+mysql -u root -p < db/10_indices.sql               # índices adicionais
+# backup e recuperação: deploy/backup_foodconnect.sh (completo, incremental, diferencial, restaurar)
 ```
 
 São 9 tabelas, 7 views, 2 procedures e 1 evento diário. A análise preditiva usa média móvel ponderada (4 semanas, pesos 4-3-2-1) calculada com funções de janela. A acurácia do método é medida no histórico (`vw_acuracia_previsao`).
