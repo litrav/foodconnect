@@ -6,7 +6,7 @@ Declaramos isso por transparência. O Manifesto Ânima para o Uso da IA pede tra
 
 ## Por que há commits assinados por "Claude"
 
-Quatro dos cinco commits deste repositório têm "Claude" como autor, porque foram criados pelo assistente a partir da conta e do ambiente dos alunos, a pedido deles. Cada um traz a linha `Co-Authored-By: Claude`. O histórico foi mantido como está, sem reescrita. O restante do histórico é dos alunos.
+Os commits listados abaixo, feitos de 16/11/2026 em diante, têm "Claude" como autor, porque foram criados pelo assistente a pedido dos alunos. O campo de autor do GitHub registra quem fez o commit; não significa que o projeto inteiro tenha sido feito pelo assistente. Cada um traz a linha `Co-Authored-By: Claude`. O histórico foi mantido como está, sem reescrita. Os commits anteriores a 16/11/2026 são dos alunos.
 
 | Commit | Data | O que o Claude fez |
 |---|---|---|
@@ -14,6 +14,7 @@ Quatro dos cinco commits deste repositório têm "Claude" como autor, porque for
 | 8b54294 | 26/11/2026 | Procedure `sp_renovar_demo` e script para renovar os lotes de demonstração |
 | d2b74b9 | 28/11/2026 | Correção: avisar quando a sessão expira, em vez de falhar em silêncio |
 | 9de7ea3 | 30/11/2026 | Triggers e auditoria (`08`), perfis DCL (`09`), índices (`10`) e script de backup e recuperação |
+| e963a3f, 5f892fe e commits seguintes | 30/11/2026 | Este arquivo (`AI_USE.md`) e a linha no README |
 
 ## Onde o Claude ajudou
 
@@ -27,6 +28,6 @@ Quatro dos cinco commits deste repositório têm "Claude" como autor, porque for
 - Escolha do tema, do escopo e das decisões do projeto.
 - Criação e configuração da conta, da rede, do banco e da máquina virtual na Oracle Cloud.
 - Execução, testes e conferência dos resultados; revisão e aprovação de tudo o que entrou no repositório e nos documentos.
-- Apresentação do projeto, a gravação do vídeo e os posts no LinkedIn.
+- Apresentação do projeto e gravação do vídeo.
 
 Os alunos respondem pelo conteúdo entregue e conseguem explicá-lo. Todos os dados do banco são de teste (fictícios).
